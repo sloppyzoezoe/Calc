@@ -45,4 +45,11 @@ button:active{
 }
 .operator-btn{
     background-color: rgb(226, 148, 46);
+    
+}
+.operator-btn:hover{
+    background-color:darkgray;
+}
+.operator-btn:active{
+    background-color:rgb(241, 79, 79);
 }
